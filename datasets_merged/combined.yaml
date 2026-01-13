@@ -1,0 +1,14 @@
+# Combined COCO + Custom Dataset
+path: datasets_merged
+
+train: images/train
+val: images/train
+
+nc: 132  # 80 COCO + 11 custom
+
+names:
+  [
+    # COCO Classes (0–79)
+    "air-conditioner", "airplane", "apple", "appliances", "backpack", "banana", "baseball_bat", "baseball_glove", "bathtub", "bear", "bed", "bench", "bicycle", "bird", "boat", "book", "bottle", "bottle_openner", "bowl", "bread_knife", "broccoli", "bus", "cake", "car", "carpet", "carrot", "cat", "ceiling-fan", "ceiling-light", "cell_phone", "center-table", "chair", "chimni", "clock", "couch", "cow", "crib", "cup", "cupboard", "curtains", "decorating-lights", "decoration-lights", "deecoration-lights", "dining_table", "dog", "donut", "door", "electronics", "elephant", "faucet", "fire_hydrant", "floor-decor", "fork", "frisbee", "giraffe", "glass", "glass-decor", "hair_drier", "handbag", "horse", "hot_dog", "indoor-plant", "keyboard", "kite", "knife", "lamps", "laptop", "light", "light-bulb", "lights", "linens", "microwave", "motorcycle", "mouse", "orange", "oven", "parking_meter", "peeler", "person", "pillows", "pizza", "plant", "plants", "pots", "potted_plant", "refrigerator", "remote", "rugs", "sandwich", "scissors", "sheep", "shelf", "shelves", "side-table", "sink", "skateboard", "skis", "small-seating", "snowboard", "sofa", "spoon", "sports_ball", "stairs", "stop_sign", "storage", "suitcase", "surfboard", "table", "table-lamp", "tables", "teddy_bear", "television", "tennis_racket", "tie", "toaster", "toilet", "tongs", "toothbrush", "traffic_light", "train", "truck", "tv", "umbrella", "vase", "wall-decor", "whisk", "white-board", "window", "windows", "wine_glass", "zebra", "glass_door"
+
+  ]
